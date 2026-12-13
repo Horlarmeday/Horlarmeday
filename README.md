@@ -5,12 +5,12 @@
   <img alt="Docker" src="https://img.shields.io/badge/-Docker-46a2f1?style=flat-square&logo=docker&logoColor=white" />
   <img alt="MySQL" src="https://img.shields.io/badge/-MySQL-31648C?style=flat-square&logo=mysql&logoColor=white" />
   <img alt="Nginx" src="https://img.shields.io/badge/-Nginx-009137?style=flat-square&logo=nginx&logoColor=white" />
-  <img alt="Typescript" src="https://img.shields.io/badge/-Typescript-F9A03C?style=flat-square&logo=javascript&logoColor=white" />
+  <img alt="Typescript" src="https://img.shields.io/badge/-Typescript-46a2f1?style=flat-square&logo=typescript&logoColor=white" />
   <img alt="Nodejs" src="https://img.shields.io/badge/-Nodejs-43853d?style=flat-square&logo=Node.js&logoColor=white" />
-  <img alt="Express" src="https://img.shields.io/badge/-Express-EEEEEE?style=flat-square&logo=express&logoColor=black" />
+  <img alt="GraphQL" src="https://img.shields.io/badge/-GraphQL-EEEEEE?style=flat-square&logo=graphql&logoColor=black" />
   <img alt="Postgres" src="https://img.shields.io/badge/-Postgres-336690?style=flat-square&logo=postgresql&logoColor=white" />
   <img alt="Redis" src="https://img.shields.io/badge/-Redis-DD0031?style=flat-square&logo=redis&logoColor=white" />
-  <img alt="React" src="https://img.shields.io/badge/-React-42B983?style=flat-square&logo=vue.js&logoColor=white" />
+  <img alt="React" src="https://img.shields.io/badge/-React-42B983?style=flat-square&logo=react&logoColor=white" />
   <img alt="AWS" src="https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=aws&logoColor=white" />
   <img alt="MongoDB" src="https://img.shields.io/badge/-MongoDB-13aa52?style=flat-square&logo=mongodb&logoColor=white" />
 </p>
